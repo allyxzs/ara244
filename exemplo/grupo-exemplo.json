@@ -1,0 +1,23 @@
+{
+  "grupo": "Clube de Corrida do Parque",
+  "membros": 318,
+  "regras": [
+    "Respeito acima de tudo, sem ofensa.",
+    "Sem spam nem propaganda de produtos.",
+    "Tópico do grupo: treinos, provas e caronas.",
+    "Horário de silêncio das 22h às 6h.",
+    "Privacidade: fotos de terceiros só com permissão.",
+    "Advertência na primeira quebra; remoção na reincidência."
+  ],
+  "papeis": [
+    {"nome": "admin", "quantidade": 2},
+    {"nome": "moderador", "quantidade": 2},
+    {"nome": "membro", "quantidade": 314}
+  ],
+  "mensagens": [
+    {"autor": "coach", "papel": "admin", "texto": "Treino de sábado sai às 7h do portão 3.", "tipo": "anuncio"},
+    {"autor": "bia", "papel": "membro", "texto": "Alguém tem vaga na carona?", "tipo": "pergunta"},
+    {"autor": "leo", "papel": "membro", "texto": "Tenho duas vagas, te busco às 6h30.", "tipo": "resposta"},
+    {"autor": "rafa", "papel": "membro", "texto": "olha esse tênis em promoção www.exemplo.invalid", "tipo": "link"}
+  ]
+}

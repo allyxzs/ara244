@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara244
+          ./bin/ara244 --version
+          node --test tests/*.test.ts
+      - name: Demo, exemplo e gráfico determinístico
+        run: |
+          ./bin/ara244 demo
+          ./bin/ara244 analisar exemplo/grupo-exemplo.json
+          ./bin/ara244 grafico /tmp/grafico-244.svg
+          diff assets/grafico.svg /tmp/grafico-244.svg
